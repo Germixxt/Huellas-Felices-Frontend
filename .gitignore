@@ -1,39 +1,20 @@
-# Variables de entorno y secretos (NO SUBIR A GITHUB)
+# Dependencias y compilados
+node_modules/
+dist/
+dist-ssr/
+*.local
+
+# Secretos y variables de entorno
 .env
-*.env
 .env.*
 !.env.example
 
-# Dependencias, compilados e IDEs
-node_modules/
-**/node_modules/
-target/
-**/target/
-dist/
-**/dist/
-dist-ssr/
-.idea/
-.vscode/
-*.iml
-*.jar
-*.war
-*.class
-*.log
+# Logs e IDEs
 npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
 pnpm-debug.log*
+.idea/
+.vscode/
 .DS_Store
 Thumbs.db
-
-# Presentaciones, capturas y guías temporales
-*.pptx
-*.pdf
-capturas-ppt/
-GUIA-DEFENSA-CODIGO*
-PASOS-MANANA*
-entregables-ava/
-*.zip
-
-# Archivo accidental en raíz (sin package.json)
-/package-lock.json
