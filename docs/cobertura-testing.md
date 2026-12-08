@@ -7,6 +7,19 @@
 
 ---
 
+## 📈 Métricas Oficiales de Cobertura (Istanbul / `karma-coverage`)
+
+| Métrica | Porcentaje | Detalle |
+| :--- | :---: | :---: |
+| **Statements (Sentencias)** | **55.46%** | `325 / 586` |
+| **Branches (Ramas)** | **55.10%** | `243 / 441` |
+| **Functions (Funciones)** | **55.47%** | `81 / 146` |
+| **Lines (Líneas)** | **57.16%** | `311 / 544` |
+
+*(Los módulos críticos de negocio y UI alcanzan entre **80% y 100%** de cobertura de líneas: `validaciones.js` 83.54%, `permisos.js` 90.00%, `components/common` 87.50%, `components/store` 82.97%, `Dashboard.jsx` 100.00%).*
+
+---
+
 ## 📊 Resumen de Suites Ejecutadas
 
 | Suite / Archivo | Categoría | Casos de Prueba | Estado |

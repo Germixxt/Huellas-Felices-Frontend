@@ -2,6 +2,8 @@
 node_modules/
 dist/
 dist-ssr/
+coverage/
+.vite/
 *.local
 
 # Secretos y variables de entorno
